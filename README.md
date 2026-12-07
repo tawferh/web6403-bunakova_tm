@@ -98,8 +98,6 @@ lab4/
 
 #### Запуск
 1. `cd lab5`
-2. `npm install`
-3. `npm start` — mock-сервер на http://localhost:3000
-4. Открыть `lab5/index.html` (например, через Live Server).
+2. `npx mock-json-server data.json`
 
 Сервер: https://github.com/ajoelp/mock-json-server, данные — `lab5/data.json`.
